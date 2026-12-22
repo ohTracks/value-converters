@@ -1,23 +1,193 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Value convertion</title>
-    <link rel="stylesheet" href="styles.css">
-
-</head>
-<body>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
     <header>
-        <h1>Value converter</h1>
+      <h1>Value converter</h1>
     </header>
 
     <main>
-        
+      <section id="cardContainer">
+        <div class="card" id="cardTime">
+          <h2>Time</h2>
+          <select name="timeMeasure" id="timeMeasure1">
+            <option value="Miliseconds">Miliseconds</option>
+            <option value="Seconds">Seconds</option>
+            <option value="Minutes">Minutes</option>
+            <option value="Hours">Hours</option>
+            <option value="Days">Days</option>
+            <option value="Weeks">Weeks</option>
+          </select>
+          <input type="number" id="timeInput1" placeholder="Enter value" />
+
+          <select name="timeMeasure" id="timeMeasure2">
+            <option value="Miliseconds">Miliseconds</option>
+            <option value="Seconds">Seconds</option>
+            <option value="Minutes">Minutes</option>
+            <option value="Hours">Hours</option>
+            <option value="Days">Days</option>
+            <option value="Weeks">Weeks</option>
+          </select>
+          <input type="number" id="timeInput2" placeholder="Result" readonly />
+        </div>
+
+        <div class="card" id="cardTemperature">
+          <h2>Temperature</h2>
+          <select name="tempMeasure" id="temperatureMeasure1">
+            <option value="Celsium">Celsium</option>
+            <option value="Fahrenheit">Fahrenheit</option>
+            <option value="Kelvin">Kelvin</option>
+          </select>
+          <input
+            type="number"
+            id="temperatureInput1"
+            placeholder="Enter value"
+          />
+
+          <select name="tempMeasure" id="temperatureMeasure2">
+            <option value="Celsium">Celsium</option>
+            <option value="Fahrenheit">Fahrenheit</option>
+            <option value="Kelvin">Kelvin</option>
+          </select>
+          <input
+            type="number"
+            id="temperatureInput2"
+            placeholder="Result"
+            readonly
+          />
+        </div>
+
+        <div class="card" id="cardLength">
+          <h2>Length</h2>
+          <select name="lengthMeasure" id="lengthMeasure1">
+            <option value="Milimeters">Milimeters</option>
+            <option value="Centimeters">Centimeters</option>
+            <option value="Meters">Meters</option>
+            <option value="Kilometers">Kilometers</option>
+            <option value="Inches">Inches</option>
+            <option value="Feet">Feet</option>
+            <option value="Miles">Miles</option>
+            <option value="Yards">Yards</option>
+          </select>
+          <input type="number" id="lengthInput1" placeholder="Enter value" />
+
+          <select name="lengthMeasure" id="lengthMeasure2">
+            <option value="Milimeters">Milimeters</option>
+            <option value="Centimeters">Centimeters</option>
+            <option value="Meters">Meters</option>
+            <option value="Kilometers">Kilometers</option>
+            <option value="Inches">Inches</option>
+            <option value="Feet">Feet</option>
+            <option value="Miles">Miles</option>
+            <option value="Yards">Yards</option>
+          </select>
+          <input
+            type="number"
+            id="lengthInput2"
+            placeholder="Result"
+            readonly
+          />
+        </div>
+
+        <div class="card" id="cardMass">
+          <h2>Mass</h2>
+
+            <select name="massMeasure" id="massMeasure1">
+              <option value="Milligrams">Milligrams</option>
+              <option value="Grams" selected>Grams</option>
+              <option value="Kilograms">Kilograms</option>
+              <option value="Tons">Tons</option>
+              <option value="Ounces">Ounces</option>
+              <option value="Pounds">Pounds</option>
+            </select>
+
+            <input type="number" id="massInput1" placeholder="Enter value" />
+
+            <select name="massMeasure" id="massMeasure2">
+              <option value="Milligrams">Milligrams</option>
+              <option value="Grams" selected>Grams</option>
+              <option value="Kilograms">Kilograms</option>
+              <option value="Tons">Tons</option>
+              <option value="Ounces">Ounces</option>
+              <option value="Pounds">Pounds</option>
+            </select>
+
+            <input
+              type="number"
+              id="massInput2"
+              placeholder="Result"
+              readonly
+            />
+          </div>
+        </div>
+
+        <div class="card" id="cardData">
+          <h2>Data</h2>
+
+            <select name="dataMeasure" id="dataMeasure1">
+              <option value="Bits">Bits</option>
+              <option value="Bytes">Bytes</option>
+              <option value="Kilobytes">Kilobytes (KB)</option>
+              <option value="Megabytes">Megabytes (MB)</option>
+              <option value="Gigabytes">Gigabytes (GB)</option>
+              <option value="Terabytes">Terabytes (TB)</option>
+            </select>
+
+            <input type="number" id="dataInput1" placeholder="Enter value" />
+
+            <select name="dataMeasure" id="dataMeasure2">
+              <option value="Bits">Bits</option>
+              <option value="Bytes">Bytes</option>
+              <option value="Kilobytes">Kilobytes (KB)</option>
+              <option value="Megabytes">Megabytes (MB)</option>
+              <option value="Gigabytes">Gigabytes (GB)</option>
+              <option value="Terabytes">Terabytes (TB)</option>
+            </select>
+
+            <input
+              type="number"
+              id="dataInput2"
+              placeholder="Result"
+              readonly
+            />
+          </div>
+        </div>
+      </section>
     </main>
 
     <footer>
-        <p>@2026 ohTracks</p>
+      <p>@2026 ohTracks</p>
     </footer>
-</body>
+  </body>
 </html>
+<!--
+<select name="Measure" id="Measure1">
+                <option value=""></option>
+                <option value=""></option>
+                <option value=""></option>
+                <option value=""></option>
+                <option value=""></option>
+                <option value="">W</option>
+                <option value=""></option>
+                <option value=""></option>
+            </select>
+            <input type="number" id="Input1">
+
+            <select name="Measure" id="Measure2">
+                <option value=""></option>
+                <option value=""></option>
+                <option value=""></option>
+                <option value=""></option>
+                <option value=""></option>
+                <option value=""></option>
+                <option value=""></option>
+                <option value=""></option>
+            </select>
+            <input type="number" id="Input2">
+-->
